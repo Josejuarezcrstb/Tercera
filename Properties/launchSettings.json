@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Tercera (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Tercera (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
