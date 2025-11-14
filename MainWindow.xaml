@@ -31,6 +31,7 @@
                 <Button x:Name="EditButton" Content="Edit" />
                 <Button x:Name="DeleteButton" Content="Delete" />
                 <Button x:Name="RefreshButton" Content="Refresh" />
+                <Button x:Name="ExportButton" Content="Export" />
             </StackPanel>
         </Grid>
 
